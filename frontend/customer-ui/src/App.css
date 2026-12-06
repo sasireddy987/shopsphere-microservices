@@ -1,0 +1,135 @@
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 38px;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(35, 30, 80, 0.09);
+}
+
+.brand {
+  color: #6544d9;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 28px;
+  letter-spacing: -1px;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 0 0 9px;
+}
+
+.subtitle {
+  color: #77778b;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #dedee8;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+}
+
+input:focus {
+  border-color: #6544d9;
+  box-shadow: 0 0 0 3px rgba(101, 68, 217, 0.1);
+}
+
+button {
+  padding: 14px;
+  background: #6544d9;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #5032bd;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.switch-link {
+  text-align: center;
+  color: #77778b;
+  font-size: 14px;
+  margin-top: 24px;
+}
+
+a {
+  color: #6544d9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  padding: 12px;
+  background: #fff0f0;
+  color: #c62828;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.profile-details {
+  background: #f7f6fc;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+.profile-details p {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.profile-card button {
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
+
